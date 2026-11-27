@@ -29,7 +29,7 @@ type: 'Concierto de Adviento'
 accessVariant: direct_register
 access:
 infobox:
-program:
+program: 2026-adviento.pdf
 ticketsale:
 directregister: https://malaga-adviento.eventbrite.es
 youtube: false

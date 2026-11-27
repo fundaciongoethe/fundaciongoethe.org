@@ -23,7 +23,7 @@ type: 'Concierto de Adviento'
 accessVariant: tickets_eventbrite
 access:
 infobox:
-program:
+program: 2026-adviento.pdf
 ticketsale: https://madrid-adviento.eventbrite.es
 directregister:
 youtube: false

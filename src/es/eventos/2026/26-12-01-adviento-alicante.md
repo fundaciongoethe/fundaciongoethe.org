@@ -27,7 +27,7 @@ type: 'Concierto de Adviento'
 accessVariant: invite_only
 access:
 infobox:
-program:
+program: 2026-adviento.pdf
 ticketsale:
 directregister:
 youtube: false

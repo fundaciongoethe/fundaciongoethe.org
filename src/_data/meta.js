@@ -24,8 +24,10 @@ module.exports = {
   },
   // home hero: flip season; overlay false hides banner even if season has default copy
   // specialImage only used when season === 'special' (falls back to images.default if null)
+
   heroImage: {
     season: 'advent', // 'default' | 'summer' | 'christmas' | 'advent' | 'special'
+    showSnow: true,
     overlay: true,
     specialImage: null,
     images: {

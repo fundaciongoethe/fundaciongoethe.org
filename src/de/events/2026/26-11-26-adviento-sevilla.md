@@ -36,7 +36,7 @@ type: 'Adventskonzert'
 accessVariant: invite_only
 access:
 infobox:
-program:
+program: 2026-adviento.pdf
 directregister:
 youtube: false
 cancelled: false
