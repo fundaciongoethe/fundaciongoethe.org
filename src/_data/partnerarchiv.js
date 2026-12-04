@@ -333,7 +333,7 @@ module.exports = {
   feda: {
     name: 'feda',
     url: 'https://www.feda-madrid.com/',
-    logo: './src/assets/images/event-sponsors/feda.png',
+    logo: './src/assets/images/event-sponsors/feda-logo.png',
   },
   cajablanca: {
     name: 'cajablanca',
