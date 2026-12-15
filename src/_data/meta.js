@@ -26,7 +26,7 @@ module.exports = {
   // specialImage only used when season === 'special' (falls back to images.default if null)
 
   heroImage: {
-    season: 'advent', // 'default' | 'summer' | 'christmas' | 'advent' | 'special'
+    season: 'christmas', // 'default' | 'summer' | 'christmas' | 'advent' | 'special'
     showSnow: true,
     overlay: true,
     specialImage: null,
@@ -60,7 +60,7 @@ module.exports = {
     heroImage: {
       default: { overlay: '', link: null, linkLabel: null },
       summer: { overlay: '', link: null, linkLabel: null },
-      christmas: { overlay: '', link: null, linkLabel: null },
+      christmas: { overlay: '¡Felices Fiestas!', link: null, linkLabel: null },
       advent: {
         overlay: 'Ya tenemos fechas para nuestros conciertos de adviento',
         link: '/es/eventos/',
@@ -182,7 +182,7 @@ module.exports = {
     heroImage: {
       default: { overlay: '', link: null, linkLabel: null },
       summer: { overlay: '', link: null, linkLabel: null },
-      christmas: { overlay: '', link: null, linkLabel: null },
+      christmas: { overlay: 'Frohe Feiertage!', link: null, linkLabel: null },
       advent: {
         overlay: 'Die Termine für unsere Adventskonzerte stehen fest!',
         link: '/de/events/',

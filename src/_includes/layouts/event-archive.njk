@@ -112,7 +112,10 @@ tags: pages
                           <p class="text-xs text-gray-600">{{ event.data | accessFromVariant(locale) }}</p>
                           <span class="w-px self-stretch bg-gray-300" aria-hidden="true"></span>
                           <p class="text-xs text-gray-600">
-                            {{ meta[locale].event.start }}: {{ event.data.date | date("HH:mm", locale) }}{% if event.data.additionalShows %}{% for show in event.data.additionalShows %} / {{ show.date | date("HH:mm", locale) }}{% endfor %}{% endif %}
+                            {{ meta[locale].event.start }}:
+                            {{ event.data.date | date("HH:mm", locale) }}{% if event.data.additionalShows %}{% for show in event.data.additionalShows %}
+                              / {{ show.date | date("HH:mm", locale) }}
+                            {% endfor %}{% endif %}
                           </p>
                         </div>
                       {% endif %}
@@ -146,7 +149,7 @@ tags: pages
         </div>
 
         <div
-          class="bg-white max-w-xl mx-auto border-t sm:border border-gray-100 sm:rounded-md"
+          class="bg-white max-w-2xl mx-auto border-t sm:border border-gray-200 sm:rounded-md"
           x-data="{selected:null}"
         >
           <ul class="shadow-box divide-y divide-gray-50">
@@ -155,7 +158,7 @@ tags: pages
               <li class="relative">
                 <button
                   type="button"
-                  class="w-full px-3 md:px-6 py-6 text-left hover:bg-gray-100 transition-colors duration-200"
+                  class="w-full px-3 md:px-6 py-6 text-left hover:bg-gray-100 transition-colors duration-200 first-of-type:sm:rounded-t-md last-of-type:sm:rounded-b-md"
                   @click="selected !== {{ loop.index }} ? selected = {{ loop.index }} : selected = null"
                 >
                   <div class="flex items-center justify-between">
