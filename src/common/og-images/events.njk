@@ -38,9 +38,11 @@ eleventyExcludeFromCollections: true
 
 {%- set venueTitle = firstVenue.data.title if firstVenue else '' -%}
 {%- set cityName = event.data.city or (firstVenue.data.city if firstVenue else '') -%}
-{%- set ribbonText = event.data.ogRibbon or event.data.type or '' -%}
+{%- set ribbonText = event.data.ogRibbon or event.data.title or '' -%}
+{# Yellow band ~50px wide — max 2 lines, short enough to fit after rotate #}
+{%- set ribbonLines = ribbonText | upper | splitlines(34, 2) -%}
 
-{%- set venueLines = venueTitle | upper | splitlines(22) -%}
+{%- set venueLines = venueTitle | upper | splitlines(30) -%}
 {%- set dayNum = event.data.date | date('DD', lang) -%}
 {%- set monthName = event.data.date | date('MMMM', lang) | upper -%}
 
@@ -73,8 +75,8 @@ eleventyExcludeFromCollections: true
     {% endfor %}
   </defs>
 
-  {# --- photo column (3) --- #}
-  <g clip-path="url(#photoClip)" filter="url(#grayscale)">
+  {# --- photo column (3) / venue image --- #}
+  <g clip-path="url(#photoClip)">
     {% if bgBase64 %}
       <image href="{{ bgBase64 }}" x="0" y="0" width="780" height="630" preserveAspectRatio="xMidYMid slice" />
     {% else %}
@@ -117,42 +119,43 @@ eleventyExcludeFromCollections: true
 
   {# --- details column (2) --- #}
   <polygon points="760,0 1200,0 1200,630 640,630" fill="{{ colorRed }}" />
-  <polygon points="760,0 810,0 690,630 640,630" fill="{{ colorYellow }}" />
-  {# offset black lines along yellow band edges #}
-  <line x1="821" y1="0" x2="693" y2="635" stroke="{{ colorInk }}" stroke-width="{{ lineWidth }}" />
+  <polygon points="728,0 820,0 692,630 620,630" fill="{{ colorYellow }}" />
 
-  {% if ribbonText %}
+  {# Parallel lines across yellow band. Glyphs grow local -y (≈ left into photo). #}
+  {% for line in ribbonLines %}
     <text
-      transform="translate(700, 480) rotate(-78)"
+      transform="translate({{ ribbonLines.length > 1 and 710 + loop.index0 * 30 or 720 }}, 320) rotate(-80)"
       font-family="{{ fontFamily | safe }}"
-      font-size="25"
+      font-size="30"
+      letter-spacing="-0.05em"
       font-weight="{{ fontWeight }}"
       fill="{{ colorInk }}"
-      text-anchor="start"
-    >
-      {{ ribbonText | upper }}
+      text-anchor="middle"
+      >{{ line }}
     </text>
-  {% endif %}
+  {% endfor %}
 
   {# date: offset black rings + orange fill #}
-  <circle cx="1050" cy="80" r="200" fill="{{ colorOrange }}" />
-  <circle cx="1054" cy="104" r="200" fill="none" stroke="{{ colorInk }}" stroke-width="{{ lineWidth }}" />
+  <circle cx="1050" cy="90" r="200" fill="{{ colorOrange }}" />
+  <circle cx="1054" cy="105" r="200" fill="none" stroke="{{ colorInk }}" stroke-width="{{ lineWidth }}" />
   <text
-    x="1060"
-    y="160"
+    x="1050"
+    y="200"
     font-family="{{ fontFamily | safe }}"
     font-size="200"
     font-weight="{{ fontWeight }}"
     fill="{{ colorInk }}"
     text-anchor="middle"
+    letter-spacing="-0.05em"
   >
     {{ dayNum }}
   </text>
   <text
     x="1050"
-    y="210"
+    y="240"
+    letter-spacing="-0.05em"
     font-family="{{ fontFamily | safe }}"
-    font-size="25"
+    font-size="30"
     font-weight="{{ fontWeight }}"
     fill="{{ colorInk }}"
     text-anchor="middle"
@@ -160,31 +163,47 @@ eleventyExcludeFromCollections: true
     {{ monthName }}
   </text>
 
-  {% if venueTitle %}
-    <rect
-      x="820"
-      y="360"
-      width="380"
-      height="{% if venueLines.length > 1 %}80{% else %}52{% endif %}"
-      fill="{{ colorWhite }}"
-    />
-    <text font-family="{{ fontFamily | safe }}" font-size="20" font-weight="{{ fontWeight }}" fill="{{ colorInk }}">
-      {% for line in venueLines %}
-        <tspan x="838" y="{{ 392 + loop.index0 * 28 }}">{{ line }}</tspan>
-      {% endfor %}
-    </text>
-  {% endif %}
+  <g transform="translate(10, -180) rotate(11)">
+    {% if venueTitle %}
+      <rect
+        x="820"
+        y="360"
+        width="600"
+        height="{% if venueLines.length > 1 %}80{% else %}52{% endif %}"
+        fill="{{ colorWhite }}"
+      />
+      <text
+        font-family="{{ fontFamily | safe }}"
+        font-size="22"
+        letter-spacing="-0.05em"
+        font-weight="{{ fontWeight }}"
+        fill="{{ colorInk }}"
+      >
+        {% for line in venueLines %}
+          <tspan x="860" y="{{ 392 + loop.index0 * 28 }}">{{ line }}</tspan>
+        {% endfor %}
+      </text>
+    {% endif %}
 
-  {% if cityName %}
-    <text
-      x="838"
-      y="{% if venueTitle %}{% if venueLines.length > 1 %}480{% else %}460{% endif %}{% else %}420{% endif %}"
-      font-family="{{ fontFamily | safe }}"
-      font-size="52"
-      font-weight="{{ fontWeight }}"
-      fill="{{ colorInk }}"
-    >
-      {{ cityName | upper }}
-    </text>
+    {% if cityName %}
+      <text
+        x="860"
+        y="{% if venueTitle %}{% if venueLines.length > 1 %}500{% else %}470{% endif %}{% else %}420{% endif %}"
+        font-family="{{ fontFamily | safe }}"
+        font-size="60"
+        letter-spacing="-0.05em"
+        font-weight="{{ fontWeight }}"
+        fill="{{ colorInk }}"
+      >
+        {{ cityName | upper }}
+      </text>
+    {% endif %}
+  </g>
+
+  {# offset black line along yellow band right edge #}
+  {% if ribbonLines.length > 1 %}
+    <line x1="830" y1="0" x2="702" y2="635" stroke="{{ colorInk }}" stroke-width="{{ lineWidth }}" />
+  {% else %}
+    <line x1="820" y1="0" x2="700" y2="635" stroke="{{ colorInk }}" stroke-width="{{ lineWidth }}" />
   {% endif %}
 </svg>

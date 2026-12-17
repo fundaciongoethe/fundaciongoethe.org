@@ -21,12 +21,12 @@ function withOffsets(spots) {
 function positionsFor(count) {
   if (count <= 0) return [];
   if (count === 1) {
-    return withOffsets([{ cx: 220, cy: 520, r: 180 }]);
+    return withOffsets([{ cx: 280, cy: 400, r: 250 }]);
   }
   if (count === 2) {
     return withOffsets([
-      { cx: 140, cy: 540, r: 150 },
-      { cx: 360, cy: 400, r: 150 },
+      { cx: 180, cy: 480, r: 170 },
+      { cx: 420, cy: 380, r: 170 },
     ]);
   }
   if (count === 3) {
