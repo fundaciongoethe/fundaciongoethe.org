@@ -13,11 +13,12 @@ ending: 2027-01-15 19:00:00
 deadline: 2027-01-15 11:00:00
 calcDuration: 2
 type: 'Visita guiada'
-accessVariant: donation
+accessVariant: invite_only
+
 access:
 infobox:
 program:
-ticketsale: https://anselm-kiefer-pedrera.eventbrite.es
+ticketsale:
 directregister:
 youtube: false
 cancelled: false

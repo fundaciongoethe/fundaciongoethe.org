@@ -43,7 +43,7 @@ module.exports = {
     donation: {
       access: 'Entrada con donación',
       infobox:
-        'Para cubrir gastos, pedimos una donación por la participación en este concierto. Esto es crucial para la logística, la seguridad y la organización de los eventos. El precio de las entradas no cubrirá el coste total de los actos, pero contribuirá a la sostenibilidad a largo plazo de nuestros programas culturales. Te agradecemos tu comprensión y apoyo.',
+        'Para cubrir gastos, pedimos una donación por la participación en este evento. Esto es crucial para la logística, la seguridad y la organización de los eventos. El precio de las entradas no cubrirá el coste total de los actos, pero contribuirá a la sostenibilidad a largo plazo de nuestros programas culturales. Te agradecemos tu comprensión y apoyo.',
     },
 
     // Ticket sale via Eventbrite
@@ -107,7 +107,7 @@ module.exports = {
     donation: {
       access: 'Eintritt mit Spende',
       infobox:
-        'Zur Deckung der Unkosten bitten wir für die Teilnahme an diesem Konzert um eine Spende. Diese Maßnahme ist entscheidend für die Logistik, Sicherheit und Organisation der Veranstaltungen. Die Eintrittspreise werden die gesamten Kosten der Veranstaltungen nicht decken, tragen jedoch dennoch zur langfristigen Nachhaltigkeit unserer kulturellen Angebote bei. Wir danken Ihnen für Ihr Verständnis und Ihre Unterstützung!',
+        'Zur Deckung der Unkosten bitten wir für die Teilnahme an diesem Event um eine Spende. Diese Maßnahme ist entscheidend für die Logistik, Sicherheit und Organisation der Veranstaltungen. Die Eintrittspreise werden die gesamten Kosten der Veranstaltungen nicht decken, tragen jedoch dennoch zur langfristigen Nachhaltigkeit unserer kulturellen Angebote bei. Wir danken Ihnen für Ihr Verständnis und Ihre Unterstützung!',
     },
 
     tickets_eventbrite: {
