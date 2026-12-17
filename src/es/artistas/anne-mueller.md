@@ -7,6 +7,7 @@ occupation: 'Música y arte'
 images: # complete path for eleventy img srcset output, alt required
   featured: ./src/assets/images/artists/anne-mueller.jpg
   alt: Anne Müller
+  credit: Mireia Miralles
 links:
   web: https://www.heu.blue
   instagram: https://www.instagram.com/heu.annemueller
