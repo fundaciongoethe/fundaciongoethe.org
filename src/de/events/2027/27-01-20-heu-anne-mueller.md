@@ -4,7 +4,7 @@ description: 'h e u Anne Müller und Lars Cölln begegnen sich im musikalischen 
 translationKey: 27heumadrid
 customSlug: heu-anne-mueller-lars-coelln-madrid-2027
 venue: [friedenskirche]
-artist: [annemueller, larscoelln]
+artist: [transit]
 partners:
   - friedenskirche
 date: 2027-01-20 19:30:00
@@ -21,6 +21,7 @@ directregister:
 youtube: false
 cancelled: false
 previewImage: artist
+flyer: ./src/assets/images/events/heu-lars-coelln.jpg
 ---
 
 h e u Anne Müller und Lars Cölln begegnen sich im musikalischen TRANSIT in Madrid.
