@@ -27,10 +27,10 @@ previewImage: venue
 
 Die erste Ausstellung in Barcelona, die dem Werk eines der einflussreichsten Künstler der heutigen Kunst gewidmet ist.
 
-Die Ausstellung der Fundació Catalunya La Pedrera bietet eine konzentrierte und bedeutungsvolle Annäherung an die konzeptuelle Welt von Anselm Kiefer (Donaueschingen, 1945). Ausgehend von einer Auswahl von rund vierzig Werken aus der Privatsammlung von Hans Grothe, einer der bedeutendsten Kiefer gewidmeten Sammlungen, ergänzt durch weitere Werke aus anderen Privatsammlungen, ermöglicht die Ausstellung einen Zugang zur symbolischen und materiellen Komplexität seines künstlerischen Schaffens.
+Barcelona zeigt erstmals eine monografische Ausstellung, die Anselm Kiefer (Donaueschingen, 1945), einem der bedeutendsten Künstler der vergangenen Jahrzehnte, gewidmet ist.
 
-Mehr als eine Ausstellung ist „Das geheime Leben der Pflanzen. Anselm Kiefer in der Sammlung Grothe“ wie ein einziges Werk, das die Kohärenz eines künstlerischen Projekts deutlich macht, das über vielfältige Formen und Medien, Malerei, Skulptur, Installation, Fotografie und Künstlerbuch, eine tiefgehende Reflexion über Erinnerung, Materie und Wissen entfaltet.
+Die von der Fundació Catalunya La Pedrera organisierte Ausstellung „Das geheime Leben der Pflanzen. Anselm Kiefer in der Sammlung Grothe“ vereint rund vierzig Werke, die überwiegend aus der Privatsammlung von Hans Grothe, einem der wichtigsten Sammler seiner Werke, stammen und durch einzelne private Leihgaben ergänzt werden. Über eine reine Präsentation einzelner Werke hinaus versteht sich die Ausstellung als Gesamtinstallation, in der Malerei, Skulptur, Fotografie und Künstlerbücher zu den Themen Erinnerung, Geschichte und Transformation der Materie miteinander in Dialog treten.
 
-Durch die Ausstellung wird uns Prof. em. Dr. Mercedes Valdivieso führen, die uns mit ihrem kunsthistorischen Fachwissen spannende Einblicke in Anselm Kiefers Werk, seine Bildsprache und die vielschichtigen Bedeutungen seiner Kunst vermitteln wird.
+Die Führung übernimmt Mercedes Valdivieso, emeritierte Professorin für Kunstgeschichte. Sie vermittelt die ikonografischen und materialspezifischen Zusammenhänge, die den Zugang zur künstlerischen Ausdruckswelt des deutschen Künstlers eröffnen.
 
-Kuratiert von: Walter Smerling
+Kurator: Walter Smerling
