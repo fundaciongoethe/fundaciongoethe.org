@@ -8,9 +8,6 @@ images: # complete path for eleventy img srcset output, alt required
   featured: ./src/assets/images/artists/transit.jpeg
   alt: TRANSIT — h e u Anne Müller & Lars Cölln
   credit: Mireia Miralles / Glenda Moor
-links:
-  web: https://www.heu.blue
-  instagram: https://www.instagram.com/heu.annemueller
 ---
 
 TRANSIT bringt die Musikerin und Künstlerin h e u Anne Müller und den Gitarristen Lars Cölln zusammen.
