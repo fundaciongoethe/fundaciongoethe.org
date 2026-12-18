@@ -1,0 +1,67 @@
+---
+description: Fundación Goethe Eleventy site — stack, locales, content conventions
+alwaysApply: true
+---
+
+# Fundación Goethe site context
+
+Stack: Eleventy 3 + Nunjucks + Tailwind + Alpine.js. Config in `.eleventy.js`. Dev: `npm start`. Images via `@11ty/eleventy-img` `Picture` shortcode (webp/jpeg at 170/550/840/1200w); originals under `src/assets/images/`.
+
+## Locales & content trees
+
+|          | German (`locale: de`) | Spanish (`locale: es`) |
+| -------- | --------------------- | ---------------------- |
+| Events   | `src/de/events/YYYY/` | `src/es/eventos/YYYY/` |
+| Artists  | `src/de/kuenstler/`   | `src/es/artistas/`     |
+| Venues   | `src/de/orte/`        | `src/es/lugares/`      |
+| News     | `src/de/aktuelles/`   | `src/es/noticias/`     |
+| Sponsors | `src/de/foerderer/`   | `src/es/promotores/`   |
+
+Locale comes from folder `de.json` / `es.json`. Folder JSON sets layout + permalink (e.g. `events.json`, `eventos.json`). DE/ES pairs share a `translationKey`.
+
+## Events (layout `evento`)
+
+One Markdown file per locale. Filename: `YY-MM-DD-slug.md` under the year folder.
+
+Key front matter: `title`, `description`, `translationKey`, `customSlug`, `venue` / `artist` (arrays of translationKeys into venue/artist collections), `city`, `location`, `space`, `partners`, `date` / `opening` / `ending` / `deadline`, `calcDuration` (hours), `type`, `accessVariant`, `previewImage`, `festive`, `cancelled`.
+
+- `venue`/`artist` keys must match the related page’s `translationKey` (compact, no hyphens: `schubertquintett`, `26soundofhollywood`).
+- `partners` keys come from `src/_data/partnerarchiv.js` (rendered by `event-partners.njk`). Logos via `Picture` — use PNG/JPEG, not SVG. Entries can be a bare key (`- lidl`) or an object with a caption under the logo: `- id: lidl` / `caption: Patrocinador en especie` (DE: `Sachsponsor`). Use the object form for **Lidl** (and other in-kind sponsors) whenever they appear.
+- `accessVariant` fills access/infobox from `src/_data/accessVariants.js` (e.g. `invite_only`, `free_capacity`, `tickets_eventbrite`). Override with explicit `access` / `infobox` when needed.
+- `invite_only`: never set `directregister` / `ticketsale` (no Eventbrite on the page; invitees get the link by mail). If a URL is already present, the layout may still render it — just don’t add one when creating the event.
+- `free_capacity` / `free_capacity_no_seats`: no registration → never show plazo/Anmeldeschluss. Prefer `deadline: false`; sidebar also hides deadline for these variants.
+- Times: `opening` = doors, `date` = start, `ending` = end; `calcDuration` in hours (`1.17` ≈ 70 min). Deadline often same-day `11:00:00` if unspecified (skip for free_capacity*).
+- Venue street address: set `address:` on the venue page (shown on the venue profile). `resolveEventLocation` falls back to `address` + city when the event has no `location`/`space` — do not duplicate the street on the event.
+- Room inside a venue: add `spaces:` map on the venue page (e.g. `fernandoderojas: Sala Fernando de Rojas`), set event `space: key` — no free-text `location`. Sidebar + schema via `helpers.resolveEventSpaceLabel` / `resolveEventLocation` (see Escorial / Circulo).
+- Multi-night = **separate** DE/ES files per night with **unique** `translationKey`s (shared keys break language switch). Slug suffixes: DE `-zwei`, ES `-segundo`.
+- Ensemble billed as one act → one artist page; members live in the artist bio, not as extra event `artist` keys (unless asked).
+- `previewImage: artist | venue` (archive card). Calendar links + future/past: `events.11tydata.js` / `eventos.11tydata.js`.
+- Optional `flyer:` path under `src/assets/images/events/` — small thumb in the event sidebar, opens in the shared lightbox.
+- `festive: true` — Advent/Christmas treatment: wraps the title in `<sparkly-text>` ([@stefanjudis/sparkly-text](https://github.com/stefanjudis/sparkly-text), vendored as `src/assets/scripts/sparkly-text.js`). Script loads on festive event pages and on the archive (`sparklyText: true` on `events.md` / `eventos.md`).
+- `draft: true` — builds locally (`npm start`); omitted from production (`ELEVENTY_ENV=production`) via `permalink: false` + `eleventyExcludeFromCollections` in `events.11tydata.js` / `eventos.11tydata.js`.
+
+### Google Sheet paste → site fields
+
+When event data is pasted from the planning sheet, columns map roughly as:
+
+| Sheet column                                                            | Site                                                                     |
+| ----------------------------------------------------------------------- | ------------------------------------------------------------------------ |
+| Name / Nombre                                                           | event `title` (+ artist page if new)                                     |
+| Art / Tipo                                                              | `type` (`Konzert` / `Concierto`, etc.)                                   |
+| Datum / fecha                                                           | `date` (start)                                                           |
+| Einlass / apertura                                                      | `opening` (doors)                                                        |
+| Beginn / Comienzo                                                       | same as `date` time                                                      |
+| Dauer / Duración                                                        | `calcDuration` (hours; 70 min → `1.17`)                                  |
+| Stadt / Ciudad                                                          | `city`                                                                   |
+| Ort / Localización                                                      | `venue` key (+ `space` / `location` for room)                            |
+| Anm.schl. / fin de inscripción                                          | `deadline`                                                               |
+| Logos auf Einladung                                                     | `partners` keys in `partnerarchiv.js`                                    |
+| Eventbrite / Eventbrite clean                                           | `directregister` or `ticketsale` + matching `accessVariant` (omit for `invite_only`) |
+| Dropbox / Pressebilder / Online (ES)                                    | source for artist/venue images & copy (download → `src/assets/images/…`) |
+| Anzahl / Aforo, Einl./P, Liste, Einl. bis, Fotogr., Konditionen, K-Mail | ops — usually not on the public page                                     |
+
+## Artists & venues
+
+Artist layout + `event-artist.njk`; venue layout + `event-venue.njk`. Artist images under `src/assets/images/artists/` — kebab-case filenames, no spaces/`©`; resize huge originals (~2000w) before commit.
+
+Venue image order in `event-venue.njk`: left if no artist, right if artist present (alternation). Build Tailwind classes via `{% set %}` — spaces next to `{% if %}` get eaten and glue class names (`overflow-hiddenmd:order-2`).

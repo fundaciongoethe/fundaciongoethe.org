@@ -49,13 +49,24 @@ layout: home
     <div class="px-3 sm:px-6 mt-10">
       <h2 class="standardtitel mb-4">{{ meta[locale].gallery }}</h2>
 
-      <div class="grid grid-cols-1 sm:grid-cols-2 gap-2 md:grid-cols-3">
-        {% for item in gallery %}
-          {%
-            Picture item.image, "aspect-[5/4] md:aspect-square", "w-full h-full object-cover
-            rounded-sm", "", "lazy"
-          %}
-        {%- endfor -%}
+      {% set lbCount = gallery | length %}
+      {% set lbId = "lightbox-post" %}
+      <div {% include "components/lightbox-alpine.njk" %}>
+        <div x-ref="thumbs" class="grid grid-cols-1 sm:grid-cols-2 gap-2 md:grid-cols-3">
+          {% for item in gallery %}
+            <button
+              type="button"
+              class="aspect-[5/4] md:aspect-square block w-full overflow-hidden p-0 border-0 bg-transparent cursor-zoom-in"
+              @click="show({{ loop.index0 }})"
+              aria-haspopup="dialog"
+              aria-controls="lightbox-post"
+              aria-label="{{ item.alt or title }}"
+            >
+              {% Picture item.image, "block w-full h-full", "w-full h-full object-cover rounded-sm", item.alt or title, "lazy", "(min-width: 768px) 33vw, 100vw" %}
+            </button>
+          {% endfor %}
+        </div>
+        {% include "components/lightbox-dialog.njk" %}
       </div>
     </div>
   {%- endif -%}

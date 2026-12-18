@@ -110,4 +110,27 @@
     {% include "partials/calendarLinks.njk" %}
   {% endif %}
   #}
+
+  {% if flyer %}
+    <div class="pt-8">
+      <p class="mb-2 text-xs font-bold uppercase tracking-wide text-gray-400">{{ meta[locale].event.flyer }}</p>
+      {% set lbCount = 1 %}
+      {% set lbId = "lightbox-flyer" %}
+      <div {% include "components/lightbox-alpine.njk" %}>
+        <div x-ref="thumbs">
+          <button
+            type="button"
+            class="max-w-[8rem] block w-full overflow-hidden p-0 border-0 bg-transparent cursor-zoom-in"
+            @click="show(0)"
+            aria-haspopup="dialog"
+            aria-controls="lightbox-flyer"
+            aria-label="{{ meta[locale].event.flyer }}: {{ title }}"
+          >
+            {% Picture flyer, "block", "w-full h-auto object-contain rounded-sm", title, "lazy", "8rem" %}
+          </button>
+        </div>
+        {% include "components/lightbox-dialog.njk" %}
+      </div>
+    </div>
+  {% endif %}
 </div>

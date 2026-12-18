@@ -290,3 +290,7 @@ h2 {
 .sponsorlist a[href*='salud-persona'] {
   @apply brightness-50 hover:brightness-100;
 }
+
+dialog.lightbox::backdrop {
+  background: rgb(0 0 0 / 0.85);
+}

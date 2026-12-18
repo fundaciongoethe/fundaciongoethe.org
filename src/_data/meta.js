@@ -113,6 +113,7 @@ module.exports = {
       deadline: 'Plazo de inscripción',
       program: 'Programa (PDF)',
       programExtra: 'Programa adicional',
+      flyer: 'Cartel',
       register: 'Inscríbete para participar',
       sale: 'Entradas',
       noEvent:
@@ -144,6 +145,11 @@ module.exports = {
       datos: 'Consiento recibir información sobre las actividades de la Fundación Goethe.',
     },
     gallery: 'Galería',
+    lightbox: {
+      close: 'Cerrar',
+      prev: 'Imagen anterior',
+      next: 'Imagen siguiente',
+    },
     sponsorlist: {
       title: 'Nuestros Promotores',
       regular: 'Promotores',
@@ -235,6 +241,7 @@ module.exports = {
       deadline: 'Anmeldeschluss',
       program: 'Programm (PDF)',
       programExtra: 'Programm (Zusatz) (PDF)',
+      flyer: 'Flyer',
       register: 'Direkt anmelden',
       sale: 'Eintrittskarten',
       noEvent:
@@ -266,6 +273,11 @@ module.exports = {
       datos: 'Ich bin damit einverstanden, Informationen über die Aktivitäten der Fundación Goethe zu erhalten.',
     },
     gallery: 'Galerie',
+    lightbox: {
+      close: 'Schließen',
+      prev: 'Vorheriges Bild',
+      next: 'Nächstes Bild',
+    },
     sponsorlist: {
       title: 'Unsere Förderer',
       regular: 'Förderer',

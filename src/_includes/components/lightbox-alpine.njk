@@ -1,0 +1,27 @@
+x-data="{
+  i: null,
+  n: {{ lbCount }},
+  src: '',
+  alt: '',
+  show(idx) {
+    this.i = idx;
+    const img = this.$refs.thumbs.querySelectorAll('img')[idx];
+    this.src = img.currentSrc || img.src;
+    this.alt = img.alt;
+    if (!this.$refs.dlg.open) this.$refs.dlg.showModal();
+  },
+  step(d) {
+    if (this.n < 2) return;
+    this.show((this.i + d + this.n) % this.n);
+  },
+  onDlgClick(e) {
+    if ('closedBy' in HTMLDialogElement.prototype) return;
+    if (e.target !== this.$refs.dlg) return;
+    const r = this.$refs.dlg.getBoundingClientRect();
+    const inside = r.top <= e.clientY && e.clientY <= r.bottom && r.left <= e.clientX && e.clientX <= r.right;
+    if (!inside) this.$refs.dlg.close();
+  }
+}"
+@keydown.arrow-right.window="if ($refs.dlg.open) step(1)"
+@keydown.arrow-left.window="if ($refs.dlg.open) step(-1)"
+@keydown.escape.window="if ($refs.dlg.open) $refs.dlg.close()"

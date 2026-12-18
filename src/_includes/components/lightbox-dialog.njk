@@ -1,0 +1,26 @@
+<dialog
+  id="{{ lbId }}"
+  x-ref="dlg"
+  closedby="any"
+  class="lightbox max-w-[min(96vw,72rem)] max-h-[96vh] w-auto bg-transparent p-0 text-white backdrop:bg-black/85"
+  aria-label="{{ meta[locale].gallery }}"
+  @click="onDlgClick($event)"
+  @close="i = null"
+>
+  <div class="relative flex flex-col items-center gap-3 p-2 sm:p-4">
+    <div class="flex w-full items-center justify-end gap-2">
+      <button type="button" class="btn btn-red" @click="$refs.dlg.close()">{{ meta[locale].lightbox.close }}</button>
+    </div>
+    <div class="flex items-center gap-2 sm:gap-4">
+      <button type="button" class="shrink-0 px-2 py-4 text-2xl hover:text-yellow-300" x-show="n > 1" @click="step(-1)">
+        <span class="sr-only">{{ meta[locale].lightbox.prev }}</span>
+        <span aria-hidden="true">‹</span>
+      </button>
+      <img :src="src" :alt="alt" class="max-h-[80vh] max-w-[min(90vw,64rem)] w-auto h-auto object-contain" />
+      <button type="button" class="shrink-0 px-2 py-4 text-2xl hover:text-yellow-300" x-show="n > 1" @click="step(1)">
+        <span class="sr-only">{{ meta[locale].lightbox.next }}</span>
+        <span aria-hidden="true">›</span>
+      </button>
+    </div>
+  </div>
+</dialog>
