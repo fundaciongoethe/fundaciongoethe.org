@@ -11,6 +11,8 @@ images: # complete path for eleventy img srcset output, alt required
 links:
   web:
   instagram:
+permalink: false
+eleventyExcludeFromCollections: true
 ---
 
 El virtuoso de la guitarra Lars Cölln, alias Cologne, es un artista afincado en Hamburgo. Su sonido refleja la amplitud de los paisajes del norte y el dinamismo de la gran ciudad. Ha colaborado con artistas como Malia, Thomas D, The KBCS, Nneka, Die Fantastischen Vier, Michael Patrick Kelly y Fat Freddy’s Drop.
