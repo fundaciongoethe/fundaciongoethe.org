@@ -1,17 +1,17 @@
 ---
-title: 'Pop & Rock Legends on Strings'
-description: 'El Parallel Quartet reinterpreta grandes éxitos de ABBA, The Beatles y Queen en la Antigua Facultad de Farmacia de Barcelona.'
+title: 'Pop & Rock on Strings'
+description: 'El Parallel Quartet reinterpreta grandes éxitos de ABBA, The Beatles y Queen en la Casa Golferichs de Barcelona.'
 translationKey: 27poprockstrings
-customSlug: pop-rock-legends-on-strings-barcelona-2027
-venue: [bcnfarmacia]
+customSlug: pop-rock-on-strings-barcelona-2027
+venue: [golferichs]
 artist: [parallelquartet]
 partners:
   - id: schwarzdigits
     caption: Patrocinador
-date: 2027-01-27 20:00:00
-opening: 2027-01-27 19:30:00
-ending: 2027-01-27 21:10:00
-deadline: 2027-01-27 11:00:00
+date: 2027-01-28 20:00:00
+opening: 2027-01-28 19:30:00
+ending: 2027-01-28 21:10:00
+deadline: 2027-01-28 11:00:00
 calcDuration: 1.17
 type: 'Concierto'
 accessVariant: invite_only
@@ -25,7 +25,7 @@ cancelled: false
 previewImage: artist
 ---
 
-## Pop & Rock Legends on Strings
+## Pop & Rock on Strings
 
 **ABBA · The Beatles · Queen**
 
@@ -35,4 +35,4 @@ El Parallel Quartet de Madrid fusiona la tradición del cuarteto de cuerda clás
 
 Darán nueva vida a temas legendarios como _Dancing Queen_, _Yesterday_ y _Bohemian Rhapsody_, combinando virtuosismo, expresividad y originales arreglos musicales.
 
-Una velada vibrante, llena de energía, emoción y sorpresas musicales, en el entorno único de la Antigua Facultad de Farmacia de Barcelona.
+Una velada vibrante, llena de energía, emoción y sorpresas musicales, en el entorno único de la Casa Golferichs de Barcelona.
