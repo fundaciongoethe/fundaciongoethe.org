@@ -1,8 +1,8 @@
 ---
-title: 'H E U Anne Müller & Lars Cölln'
-description: 'h e u Anne Müller und Lars Cölln begegnen sich im musikalischen TRANSIT in Madrid – Konzert mit raumgreifenden Videoprojektionen.'
+title: 'h e u Anne Müller – TRANSIT'
+description: 'Konzert von h e u Anne Müller mit raumgreifenden Videoprojektionen in der Friedenskirche Madrid.'
 translationKey: 27heumadrid
-customSlug: heu-anne-mueller-lars-coelln-madrid-2027
+customSlug: heu-anne-mueller-transit-madrid-2027
 venue: [friedenskirche]
 artist: [transit]
 partners:
@@ -21,15 +21,11 @@ directregister:
 youtube: false
 cancelled: false
 previewImage: artist
-flyer: ./src/assets/images/events/heu-lars-coelln.jpg
+flyer: ./src/assets/images/events/transit-2027.jpg
 ---
 
-h e u Anne Müller und Lars Cölln begegnen sich im musikalischen TRANSIT in Madrid.
+Das Konzert mit raumgreifenden Videoprojektionen wird von Anne Müllers Eigenkompositionen getragen. Sie verwebt Gesang, Querflöte, Keys und Looplandschaften, vorzugsweise live erzeugt mit Alltagsgegenständen und lyrischen Texten mit akustischen Aufnahmen ihrer Reisen, wie zum Beispiel Marktatmosphären aus Hong Kong.
 
-Das Konzert mit raumgreifenden Videoprojektionen wird von Anne Müllers Eigenkompositionen getragen. Sie verwebt Gesang, Querflöte, Keys und Looplandschaften, vorzugsweise live erzeugt mit Alltagsgegenständen und lyrischen Texten mit harmonischen Jazz-Soul-Assoziationen.
-
-Gemeinsam mit Lars Cölln entsteht ein grooviger, oszillierender Konzertraum, geprägt von einem Interesse an Übergangszuständen und Atmosphären.
-
-Die warmen Klangfarben ihrer Stimme und die deutschsprachigen Texte schaffen berührende Momente, die die Beziehung zwischen Klang, Bild, Raum und Erinnerung untersuchen.
+Es entsteht ein grooviger, oszillierender Konzertraum zwischen Jazz, Soul und Klangkunst, geprägt von einem Interesse an Übergangszuständen und Atmosphären. Die warmen Klangfarben ihrer Stimme und die deutschsprachigen Texte schaffen berührende Momente, die die Beziehung zwischen Klang, Bild, Raum und Erinnerung untersuchen.
 
 h e u Anne Müllers Arbeiten zeichnen sich durch Sensibilität, Reduktion und einen intuitiven, dabei konzeptionell fundierten Ansatz aus.

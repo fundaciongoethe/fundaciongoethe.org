@@ -1,8 +1,8 @@
 ---
-title: 'H E U Anne Müller & Lars Cölln'
-description: 'h e u Anne Müller y Lars Cölln se encuentran en Madrid en un TRANSIT musical – concierto con proyecciones de vídeo que envuelven el espacio.'
+title: 'h e u Anne Müller – TRANSIT'
+description: 'Concierto de h e u Anne Müller con proyecciones de vídeo que envuelven el espacio en la Friedenskirche de Madrid.'
 translationKey: 27heumadrid
-customSlug: heu-anne-mueller-lars-coelln-madrid-2027
+customSlug: heu-anne-mueller-transit-madrid-2027
 venue: [friedenskirche]
 artist: [transit]
 partners:
@@ -21,15 +21,11 @@ directregister:
 youtube: false
 cancelled: false
 previewImage: artist
-flyer: ./src/assets/images/events/heu-lars-coelln.jpg
+flyer: ./src/assets/images/events/transit-2027.jpg
 ---
 
-h e u Anne Müller y Lars Cölln se encuentran en Madrid en un TRANSIT musical.
+El concierto, acompañado de proyecciones de vídeo que envuelven el espacio, gira en torno a las composiciones originales de Anne Müller. La artista entrelaza voz, flauta travesera, teclados, paisajes sonoros creados mediante loops y textos poéticos con grabaciones realizadas durante sus viajes, como las atmósferas de los mercados de Hong Kong. Los loops se generan preferentemente en directo a partir de objetos cotidianos.
 
-El concierto, acompañado de proyecciones de vídeo que envuelven el espacio, se articula en torno a las composiciones originales de Anne Müller. La artista entrelaza la voz, la flauta travesera, los teclados y los paisajes sonoros construidos mediante loops —generados preferentemente en directo con objetos cotidianos— con textos líricos y resonancias armónicas del jazz y el soul.
+Surge así un universo sonoro lleno de groove que oscila entre el jazz, el soul y el arte sonoro, inspirado por el interés en los estados de transición y las atmósferas. La calidez de su voz y los textos en alemán dan lugar a momentos de gran sensibilidad que exploran la relación entre sonido, imagen, espacio y memoria.
 
-Junto a Lars Cölln, surge un espacio de concierto vibrante y oscilante, impregnado de groove y marcado por el interés en los estados de transición y las atmósferas.
-
-Los cálidos matices sonoros de su voz y los textos en alemán crean momentos conmovedores que exploran la relación entre sonido, imagen, espacio y memoria.
-
-Las obras de h e u Anne Müller se caracterizan por su sensibilidad, su lenguaje depurado y un enfoque intuitivo, a la vez que sólidamente fundamentado en lo conceptual.
+La obra de h e u Anne Müller se distingue por su sensibilidad, su búsqueda de lo esencial y un enfoque intuitivo sustentado en una sólida base conceptual.

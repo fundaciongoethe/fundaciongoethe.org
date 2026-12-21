@@ -14,11 +14,11 @@ ending: 2027-01-27 21:10:00
 deadline: 2027-01-27 11:00:00
 calcDuration: 1.17
 type: 'Konzert'
-accessVariant: tickets_eventbrite
+accessVariant: invite_only
 access:
 infobox:
 program:
-ticketsale: https://Parallel-Quartet-BCN.eventbrite.es
+ticketsale:
 directregister:
 youtube: false
 cancelled: false
@@ -33,6 +33,6 @@ Erleben Sie die unvergesslichen Hits von ABBA, den Beatles und Queen in einem fa
 
 Das Parallel Quartet aus Madrid verbindet klassische Streichquartett-Tradition mit innovativen musikalischen Ideen und begeistert durch seine Vielseitigkeit. Das international gefragte Ensemble konzertierte bereits auf bedeutenden Bühnen, darunter im Königlichen Palast von Madrid auf den berühmten Stradivari-Instrumenten der königlichen Sammlung sowie in Oslo im Rahmen der Feierlichkeiten zum Friedensnobelpreis.
 
-Die Musiker verleihen Welthits wie *Dancing Queen*, *Yesterday* und *Bohemian Rhapsody* mit Virtuosität, Spielfreude und kreativen Arrangements eine ganz besondere Note.
+Die Musiker verleihen Welthits wie _Dancing Queen_, _Yesterday_ und _Bohemian Rhapsody_ mit Virtuosität, Spielfreude und kreativen Arrangements eine ganz besondere Note.
 
 Freuen Sie sich auf einen mitreißenden Konzertabend voller Energie, Emotionen und musikalischer Überraschungen in der stimmungsvollen Antigua Facultad de Farmacia in Barcelona.
